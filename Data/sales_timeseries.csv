@@ -1,0 +1,17 @@
+Date,Product,Category,Region,Sales
+2025-01,P001,Electronics,West,45000
+2025-01,P002,Clothing,West,32000
+2025-01,P003,Electronics,East,67000
+2025-01,P004,Furniture,South,23000
+2025-02,P001,Electronics,West,52000
+2025-02,P002,Clothing,West,41000
+2025-02,P003,Electronics,East,73000
+2025-02,P004,Furniture,South,28000
+2025-03,P001,Electronics,West,48000
+2025-03,P002,Clothing,West,39000
+2025-03,P003,Electronics,East,69000
+2025-03,P004,Furniture,South,26000
+2025-04,P001,Electronics,West,55000
+2025-04,P002,Clothing,West,43000
+2025-04,P003,Electronics,East,76000
+2025-04,P004,Furniture,South,31000

@@ -1,0 +1,15 @@
+Time series & category charts - Summary
+=======================================
+Generated: 2026-02-08 12:03 IST
+Records: 16 | Period: 2025 Q1-Q2
+
+KEY RESULTS:
+• Total Sales:     $748,000
+• Top Category:    Electronics
+• Peak Quarter:    Q1
+
+CHARTS: 4 generated (line/bar/pie)
+PNG: week2_dashboard.png (300 DPI)
+
+Syntecxhub Week 2 Complete!
+=======================================
